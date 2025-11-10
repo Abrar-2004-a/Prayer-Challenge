@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prayer Challenge</title>
+  <!--tailwindCdn---->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+      <link href="./output.css" rel="stylesheet">
+
+
+      <!--Asiox--->
+     <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+<body>
+  
+ <header class="container md:max-[1440px] flex flex-col space-4 items-center gap-y-8 px-4  py-4 mx-auto  mt-12 shadow-2xl rounded-2xl border-t-green-300 border-t-4">
+  <div class="flex flex-col space-4 items-center gap-y-8     ">
+  
+     <h1  id="cityName" class="md:text-6xl text-4xl text-black font-semibold text-center ">
+      Prayer Times in  Cairo
+     </h1>
+    
+     <div class="flex md:flex-row flex-col space-x-4 gap-4 text-black">
+      <p id="gregorianDate" class="font-semibold md:text-2xl text-lg  "> </p>
+     <p id="hijriDate"  class="font-semibold md:text-2xl text-lg"></p>
+     </div>
+
+     <div class="bg-green-300 lg:w-250 md:w-150 w-[260px] h-0.5 rounded-2xl  ">
+
+     </div>
+  </div>
+
+  <div class="grid lg:grid-cols-6 md:grid-cols-3 grid-cols-2 gap-4   ">
+
+   <div id="Fajr" class="h-32 w-32 rounded-2xl bg-[#f2f2f2]  flex  flex-col items-center justify-center ">
+    <p  class="text-lg font-bold ">Fajr</p>
+
+    <p class="text-lg font-semibold ">04:47 AM</p>
+   </div>
+
+   <!--sunrise--->
+
+   <div id="Sunrise" class="h-32 w-32 rounded-2xl bg-[#f2f2f2]  flex  flex-col items-center justify-center ">
+    <p  class="text-lg font-bold ">Sunrise</p>
+
+    <p class="text-lg font-semibold ">06:15 AM</p>
+   </div>
+
+   <!--Dhuhr--->
+   
+   <div id="Dhuhr" class="h-32 w-32 rounded-2xl bg-[#f2f2f2]  flex  flex-col items-center justify-center ">
+    <p class="text-lg font-bold ">Dhuhr</p>
+    <p class="text-lg font-semibold ">11:39 AM</p>
+   </div>
+   <!--Asr--->
+   
+   <div id="Asr" class="h-32 w-32 rounded-2xl bg-[#f2f2f2]  flex  flex-col items-center justify-center ">
+    <p class="text-lg font-bold ">Asr</p>
+
+    <p class="text-lg font-semibold ">02:41 PM</p>
+   </div>
+
+   <!---maghrib-->
+   
+   <div id="Maghrib" class="h-32 w-32 rounded-2xl bg-[#f2f2f2]  flex  flex-col items-center justify-center ">
+    <p class="text-lg font-bold ">Maghrib</p>
+
+    <p class="text-lg font-semibold ">05:02 PM</p>
+   </div>
+
+   <!--isha-->
+   
+   <div id="Isha" class="h-32 w-32 rounded-2xl bg-[#f2f2f2]  flex  flex-col items-center justify-center ">
+    <p class="text-lg font-bold ">Isha</p>
+
+    <p class="text-lg font-semibold ">06:22 PM</p>
+   </div>
+<!---Select-->
+  </div>
+
+  <select id="citySelect" class="p-4 border rounded-lg font-semibold text-lg outline-none bg-[#f2f2f2]  ">
+  <option value="Cairo">Cairo</option>
+  <option value="Alexandria">Alexandria</option>
+  <option value="Giza">Giza</option>
+  <option value="Luxor">Luxor</option>
+  <option value="Aswan">Aswan</option>
+</select>
+
+
+ </header>
+  
+
+ <script src="script.js"></script>
+</body>
+</html>
